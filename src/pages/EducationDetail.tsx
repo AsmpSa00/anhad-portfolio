@@ -1,7 +1,7 @@
 import React from 'react';
 import { useParams, Link } from 'react-router-dom';
 import styled from 'styled-components';
-import { Container, PageWrapper, Button, theme } from '../styles/GlobalStyles';
+import { Container, PageWrapper, theme } from '../styles/GlobalStyles';
 
 const BackButton = styled(Link)`
   display: inline-flex;

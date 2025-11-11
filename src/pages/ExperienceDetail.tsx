@@ -49,18 +49,6 @@ const Period = styled.p`
   margin-bottom: 2rem;
 `;
 
-const CompanyImage = styled.img`
-  width: 100%;
-  max-width: 400px;
-  height: auto;
-  border-radius: 12px;
-  border: 2px solid ${theme.colors.border};
-  margin: 2rem 0;
-  display: block;
-  margin-left: auto;
-  margin-right: auto;
-  background: ${theme.colors.cardBackground};
-`;
 
 const Description = styled.div`
   font-size: 1.1rem;

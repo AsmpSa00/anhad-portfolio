@@ -73,30 +73,8 @@ const NavLink = styled(Link)<{ $isActive?: boolean }>`
   }
 `;
 
-const MobileMenuButton = styled.button`
-  display: none;
-  flex-direction: column;
-  gap: 4px;
-  padding: 0.5rem;
-  background: transparent;
-  border: none;
-  cursor: pointer;
-
-  @media (max-width: ${theme.breakpoints.mobile}) {
-    display: flex;
-  }
-
-  span {
-    width: 25px;
-    height: 3px;
-    background: ${theme.colors.text};
-    transition: all 0.3s ease;
-  }
-`;
-
 const Navigation: React.FC = () => {
   const location = useLocation();
-  const [isMobileMenuOpen, setIsMobileMenuOpen] = React.useState(false);
 
   const navItems = [
     { path: '/', label: 'Home' },

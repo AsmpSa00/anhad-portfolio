@@ -3,9 +3,8 @@ import styled from 'styled-components';
 import { useNavigate } from 'react-router-dom';
 import { Container, Card, PageWrapper, theme } from '../styles/GlobalStyles';
 import { IconType } from 'react-icons';
-import { DiPython, DiReact, DiNodejs, DiMongodb, DiJavascript1 } from 'react-icons/di';
+import { DiPython, DiReact, DiNodejs, DiJavascript1 } from 'react-icons/di';
 import { SiTypescript, SiTableau, SiTensorflow, SiSolidity, SiNextdotjs, SiDocker } from 'react-icons/si';
-import { MdWork } from 'react-icons/md';
 
 const PageTitle = styled.h1`
   font-size: 3rem;
