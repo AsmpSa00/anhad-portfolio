@@ -74,7 +74,7 @@ const Home: React.FC = () => {
   const navigationCards = [
     {
       title: 'Education',
-      description: 'Certifications from Microsoft, University of Michigan, and more.',
+      description: 'McMaster University, Microsoft, University of Michigan, and more.',
       path: '/education',
     },
     {
@@ -100,9 +100,15 @@ const Home: React.FC = () => {
         <Hero>
           <Name>Anhad Chawla</Name>
           <Introduction>
-            I'm Anhad Chawla, a learner with a passion for technology and innovation. 
-            I enjoy exploring new frameworks, building creative solutions, and turning 
-            ideas into reality through code. Let's connect and collaborate together.
+            AI Integration Advocate | Seeking New Opportunities | Python & Node.js Developer | Building Smart Automation with n8n & LLMs.
+            <br /><br />
+            I’m Anhad Chawla, a developer and student passionate about building real-world AI solutions.
+            <br />
+            I’m currently working with Python, Node.js, and tools like n8n to create AI-powered workflows that solve practical problems. My projects focus on connecting large language models with automation logic in ways that are actually useful.
+            <br />
+            I learn by building—every project sharpens how I approach agent design, prompt handling, decision flows, and system integration. I’m especially interested in AI agents and how they can be used to automate real tasks in structured, meaningful ways.
+            <br />
+            I’m always exploring new tools and approaches to push what these systems can do. If you’re working in AI, automation, or building with LLMs, I’d love to connect.
           </Introduction>
         </Hero>
 

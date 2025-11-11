@@ -65,37 +65,38 @@ const Description = styled.p`
   line-height: 1.6;
 `;
 
+const MoreLink = styled.span`
+  display: inline-block;
+  margin-top: 0.75rem;
+  color: ${theme.colors.accent};
+  font-weight: 600;
+  font-size: 0.95rem;
+`;
+
 const Experience: React.FC = () => {
   const navigate = useNavigate();
 
   const experienceData = [
     {
+      id: 'gdsc-mcmaster',
+      company: 'Google Developer Student Clubs (GDSC) McMaster University',
+      role: 'Open Source AI Developer',
+      period: 'Sep 2025 - Present · Hamilton, Ontario, Canada · Hybrid',
+      description: 'Selected as an AI Specialist for the GDSC Open Source team, building InterfaceAI, a next-generation agent designed to revolutionize web browsing from an imperative to declarative model through AI-powered Chrome extension development.',
+    },
+    {
       id: 'needpedia',
       company: 'NEEDPEDIA',
       role: 'Developer',
-      period: 'May 2023 - Present',
-      description: 'Full-stack development focusing on web applications, API integration, and database management. Working with modern technologies to deliver scalable solutions.',
+      period: 'May 2023 – Feb 2024 · Remote',
+      description: 'Built dynamic applications across Python (backend) and React.js (frontend). Integrated AI-driven features using Node.js to automate workflows and improve efficiency.',
     },
     {
       id: 'igeo-consultants',
       company: 'IGEO Consultants',
-      role: 'Data Analyst',
-      period: 'January 2023 - April 2023',
-      description: 'Geospatial data analysis and visualization using advanced tools. Created insights from geographic data to support decision-making processes.',
-    },
-    {
-      id: 'freelance-developer',
-      company: 'Freelance',
-      role: 'Web Developer',
-      period: 'June 2022 - December 2022',
-      description: 'Independent web development projects for small businesses and startups. Specialized in responsive design and modern web technologies.',
-    },
-    {
-      id: 'tech-intern',
-      company: 'Tech Solutions Inc.',
-      role: 'Software Engineering Intern',
-      period: 'Summer 2022',
-      description: 'Summer internship focusing on software development best practices, version control, and collaborative development in an agile environment.',
+      role: 'Data Analyst / UI/UX Designer',
+      period: 'Sep 2022 – May 2023 · Mississauga, ON',
+      description: 'Analyzed datasets with Python and visualized insights via Power BI & Tableau. Applied statistical analysis to inform product UX for better user outcomes.',
     },
   ];
 
@@ -122,6 +123,7 @@ const Experience: React.FC = () => {
               <Role>{exp.role}</Role>
               <Period>{exp.period}</Period>
               <Description>{exp.description}</Description>
+              <MoreLink>Learn more →</MoreLink>
             </ExperienceCard>
           ))}
         </ExperienceGrid>

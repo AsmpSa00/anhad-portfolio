@@ -87,125 +87,82 @@ const EducationDetail: React.FC = () => {
 
   // Education data - in a real app, this would come from an API or context
   const educationData: Record<string, any> = {
+    'mcmaster-university': {
+      institution: 'McMaster University',
+      degree: 'B.A.Sc., Computer Science (Co-op)',
+      date: '',
+      certificateImage: '/images/certificates/mcmaster.png',
+      description: `
+        <p>Focused on the development and testing of software and software systems, with a strong foundation in:</p>
+        <ul>
+          <li>Mathematical models and computational theory</li>
+          <li>Algorithms and data structures</li>
+          <li>Data analysis, security, and systems design</li>
+          <li>End-to-end software engineering practices</li>
+        </ul>
+      `,
+    },
     'azure-fundamentals': {
       institution: 'Microsoft',
-      degree: 'Azure Fundamentals (AZ-900)',
-      date: 'Completed: March 2024',
-      certificateImage: '/images/certificates/azure-fundamentals.png', // Placeholder path
+      degree: 'Azure Fundamentals',
+      date: '',
+      certificateImage: '/images/certificates/Azure%20Fundamentals.png',
       description: `
-        <p>The Microsoft Azure Fundamentals certification validates my foundational knowledge of cloud services and how those services are provided with Microsoft Azure.</p>
-        
-        <p>Key areas covered include:</p>
-        <ul>
-          <li>Cloud concepts and Azure core services</li>
-          <li>Azure pricing, support, and service level agreements</li>
-          <li>Security, privacy, compliance, and trust</li>
-          <li>Azure management and governance</li>
-        </ul>
-        
-        <p>This certification has provided me with a solid foundation in cloud computing and Microsoft Azure services, enabling me to contribute effectively to cloud-based projects and understand the fundamental concepts of cloud infrastructure.</p>
+        <p>I expanded my expertise in cloud computing and Azure services. Ready to apply this to propel projects forward with enhanced cloud capabilities.</p>
       `,
     },
-    'python-data-science': {
+    'python-programming': {
       institution: 'University of Michigan',
-      degree: 'Applied Data Science with Python Specialization',
-      date: 'Completed: September 2023',
-      certificateImage: '/images/certificates/python-data-science.png', // Placeholder path
+      degree: 'Python — Programming',
+      date: '',
+      certificateImage: '/images/certificates/Python%20Certficate_page-0001%20(1).jpg',
       description: `
-        <p>A comprehensive specialization covering the essential tools and techniques for data science using Python programming language.</p>
-        
-        <p>The specialization included:</p>
-        <ul>
-          <li>Introduction to Data Science in Python</li>
-          <li>Applied Plotting, Charting & Data Representation in Python</li>
-          <li>Applied Machine Learning in Python</li>
-          <li>Applied Text Mining in Python</li>
-          <li>Applied Social Network Analysis in Python</li>
-        </ul>
-        
-        <p>Through hands-on projects and assignments, I gained practical experience with pandas, matplotlib, scikit-learn, and other essential Python libraries for data analysis and machine learning.</p>
+        <p>Learned Python fundamentals: variables, conditional and repeated execution, functions, and code reuse—applied through practical exercises.</p>
       `,
     },
-    'react-certification': {
-      institution: 'Meta',
-      degree: 'React Native Specialization',
-      date: 'Completed: July 2023',
-      certificateImage: '/images/certificates/react-native.png', // Placeholder path
+    'sql-masterclass': {
+      institution: 'Independent',
+      degree: 'SQL Masterclass',
+      date: '',
+      certificateImage: '/images/certificates/SQL%20certficate.jpg',
       description: `
-        <p>An intensive program focused on building cross-platform mobile applications using React Native framework.</p>
-        
-        <p>Core topics covered:</p>
-        <ul>
-          <li>React Native fundamentals and component architecture</li>
-          <li>Navigation and state management</li>
-          <li>Working with APIs and external data</li>
-          <li>Platform-specific features and native modules</li>
-          <li>Performance optimization and testing</li>
-        </ul>
-        
-        <p>This specialization equipped me with the skills to develop efficient, user-friendly mobile applications that work seamlessly across iOS and Android platforms.</p>
+        <p>Employed essential SQL commands, sorting and filtering techniques, and improved performance using views and indexes.</p>
       `,
     },
-    'aws-cloud': {
-      institution: 'Amazon Web Services',
-      degree: 'AWS Cloud Practitioner',
-      date: 'Completed: January 2024',
-      certificateImage: '/images/certificates/aws-cloud-practitioner.png', // Placeholder path
+    'react-developer': {
+      institution: 'Independent',
+      degree: 'React Developer',
+      date: '',
+      certificateImage: '/images/certificates/React%20Certficate.jpg',
       description: `
-        <p>The AWS Cloud Practitioner certification validates my overall understanding of the AWS Cloud platform and demonstrates cloud fluency and foundational AWS knowledge.</p>
-        
-        <p>Key knowledge areas:</p>
-        <ul>
-          <li>AWS Cloud concepts and value proposition</li>
-          <li>AWS services for compute, networking, storage, and databases</li>
-          <li>AWS security and compliance</li>
-          <li>AWS pricing, billing, and support models</li>
-        </ul>
-        
-        <p>This certification has strengthened my understanding of cloud computing principles and AWS services, enabling me to make informed decisions about cloud architecture and implementation.</p>
+        <p>Built enterprise-level React applications and deployed to production. Used Hooks, Context API, Suspense, lazy-loading, Firebase, and shipped PWAs.</p>
       `,
     },
-    'power-bi': {
-      institution: 'Microsoft',
-      degree: 'Power BI Data Analyst Associate',
-      date: 'Completed: November 2023',
-      certificateImage: '/images/certificates/power-bi.png', // Placeholder path
+    'tableau-masterclass': {
+      institution: 'Independent',
+      degree: 'Tableau — A–Z Masterclass',
+      date: '',
+      certificateImage: '/images/certificates/Tableau%20Certificate.jpg',
       description: `
-        <p>This certification validates my skills in using Microsoft Power BI to help businesses make data-driven decisions through effective data visualization and business intelligence.</p>
-        
-        <p>Skills demonstrated:</p>
-        <ul>
-          <li>Data preparation and modeling</li>
-          <li>Data visualization and reporting</li>
-          <li>Deploying and maintaining assets</li>
-          <li>Working with workspaces and datasets</li>
-          <li>Implementing security and governance</li>
-        </ul>
-        
-        <p>Through this certification, I've developed expertise in transforming raw data into meaningful insights and creating compelling dashboards that drive business decisions.</p>
+        <p>Developed data visualizations in Tableau (2022+) to discover patterns like customer behavior and sales trends for stakeholders.</p>
       `,
     },
-    'bachelor-degree': {
-      institution: 'Your University',
-      degree: 'Bachelor of Science in Computer Science',
-      date: '2020-2024',
-      certificateImage: '/images/certificates/bachelor-degree.png', // Placeholder path
+    'power-bi-masterclass': {
+      institution: 'Independent',
+      degree: 'Power BI — Masterclass',
+      date: '',
+      certificateImage: '/images/certificates/Power%20Bi%20Certficate.jpg',
       description: `
-        <p>A comprehensive four-year program that provided me with a strong foundation in computer science principles, software engineering, and technology innovation.</p>
-        
-        <p>Core curriculum included:</p>
-        <ul>
-          <li>Data Structures and Algorithms</li>
-          <li>Object-Oriented Programming</li>
-          <li>Database Systems</li>
-          <li>Computer Networks</li>
-          <li>Software Engineering</li>
-          <li>Artificial Intelligence and Machine Learning</li>
-          <li>Web Development</li>
-          <li>Mobile Application Development</li>
-        </ul>
-        
-        <p>My academic experience was enriched by practical projects, internships, and collaborative work that prepared me for real-world challenges in the technology industry.</p>
+        <p>Generated valuable insights and dashboards to support strategic decision-making and create competitive advantages.</p>
+      `,
+    },
+    'sm-dy-ossd': {
+      institution: "St. Marguerite d'Youville Secondary School",
+      degree: 'OSSD',
+      date: '',
+      certificateImage: '/images/certificates/ossd.png',
+      description: `
+        <p>Honor roll student achieving 90%+ average towards the Ontario Secondary School Diploma.</p>
       `,
     },
   };

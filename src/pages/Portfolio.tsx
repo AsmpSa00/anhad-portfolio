@@ -4,7 +4,7 @@ import { useNavigate } from 'react-router-dom';
 import { Container, Card, PageWrapper, theme } from '../styles/GlobalStyles';
 import { IconType } from 'react-icons';
 import { DiPython, DiReact, DiNodejs, DiMongodb, DiJavascript1 } from 'react-icons/di';
-import { SiTypescript, SiTableau, SiTensorflow, SiSolidity, SiNextdotjs } from 'react-icons/si';
+import { SiTypescript, SiTableau, SiTensorflow, SiSolidity, SiNextdotjs, SiDocker } from 'react-icons/si';
 import { MdWork } from 'react-icons/md';
 
 const PageTitle = styled.h1`
@@ -76,6 +76,14 @@ const ProjectDescription = styled.p`
   margin-bottom: 1.5rem;
 `;
 
+const MoreLink = styled.span`
+  display: inline-block;
+  margin-top: 0.5rem;
+  color: ${theme.colors.accent};
+  font-weight: 600;
+  font-size: 0.95rem;
+`;
+
 const TechIcons = styled.div`
   display: flex;
   gap: 1rem;
@@ -104,60 +112,60 @@ const Portfolio: React.FC = () => {
     technologies: IconType[];
   }[] = [
     {
+      id: 'ai-voice-agent',
+      title: 'AI Voice Agent for Restaurants',
+      description: 'Built a voice agent that takes live phone orders, uses GPT to process them, and texts order summaries automatically via Twilio + n8n.',
+      image: '/images/projects/ai_voice.png',
+      technologies: [DiNodejs, DiPython, SiDocker],
+    },
+    {
+      id: 'project-1-geospatial',
+      title: 'Geospatial Imaging & Satellite Tracking',
+      description: 'Express backend, satellite AOI drawing, weather data integration, and real-time tracking endpoints in Node.js.',
+      image: '/images/projects/geo_track.png',
+      technologies: [DiNodejs, DiPython, SiTableau],
+    },
+    {
       id: 'ai-chatbot',
-      title: 'AI-Powered Restaurant Chatbot',
-      description: 'An intelligent chatbot for restaurant ordering with natural language processing and machine learning capabilities.',
-      image: '/images/projects/ai-chatbot.png',
+      title: 'AI-Powered Restaurant Chatbot System',
+      description: 'NLP + voice recognition to handle menus, orders, and reservations—reducing wait times and cutting third-party fees.',
+      image: '/images/projects/ai_chat.png',
       technologies: [DiPython, SiTensorflow, DiReact, DiNodejs],
     },
     {
-      id: 'geospatial-software',
-      title: 'Geospatial Data Visualization Platform',
-      description: 'A comprehensive platform for analyzing and visualizing geographic data with interactive maps and dashboards.',
-      image: '/images/projects/geospatial-platform.png',
-      technologies: [DiPython, MdWork, SiTableau, DiReact],
+      id: 'project-4-nft',
+      title: 'Furious Formula NFT Project',
+      description: 'Python-based dynamic image generation + Solana smart contracts; executed minting with strong audience engagement.',
+      image: '/images/projects/furious_formula.gif',
+      technologies: [SiSolidity, DiJavascript1],
     },
     {
-      id: 'ecommerce-platform',
-      title: 'E-Commerce Web Application',
-      description: 'Full-stack e-commerce solution with payment integration, inventory management, and admin dashboard.',
-      image: '/images/projects/ecommerce.png',
-      technologies: [DiReact, DiNodejs, DiMongodb, SiTypescript],
+      id: 'project-5-pc-build',
+      title: 'Custom PC Build',
+      description: 'Budgeted, sourced, and assembled optimized PC builds—hands-on experience with hardware selection and configuration.',
+      image: '/images/projects/build_pc.png',
+      technologies: [DiJavascript1],
     },
     {
-      id: 'blockchain-voting',
-      title: 'Blockchain Voting System',
-      description: 'Decentralized voting application built on Ethereum with smart contracts ensuring transparency and security.',
-      image: '/images/projects/blockchain-voting.png',
-      technologies: [SiSolidity, DiReact, DiJavascript1],
+      id: 'project-3-websites',
+      title: 'Websites: IGEO, IGEO Constructions, Portfolio',
+      description: 'Planned, designed, and launched multiple sites (igeoconsultants.com, igeoconstructions.com, and this site).',
+      image: '/images/projects/web_dev.png',
+      technologies: [DiReact, SiNextdotjs, SiTypescript],
     },
     {
-      id: 'task-manager',
-      title: 'Project Management Dashboard',
-      description: 'Collaborative project management tool with real-time updates, team collaboration, and progress tracking.',
-      image: '/images/projects/task-manager.png',
-      technologies: [SiNextdotjs, SiTypescript, DiMongodb],
+      id: 'project-6-content',
+      title: 'Content Creation & Video Editing',
+      description: 'Produced for DailyDoingsYT and freelance for 4+ years—storytelling, editing, and attention-grabbing visuals.',
+      image: '/images/projects/vid_edit.png',
+      technologies: [DiJavascript1],
     },
     {
-      id: 'weather-app',
-      title: 'Real-Time Weather Application',
-      description: 'Modern weather application with location-based forecasts, interactive maps, and weather alerts.',
-      image: '/images/projects/weather-app.png',
-      technologies: [DiReact, SiTypescript, DiNodejs],
-    },
-    {
-      id: 'data-analyzer',
-      title: 'Business Intelligence Dashboard',
-      description: 'Advanced analytics dashboard for business metrics with data visualization and predictive modeling.',
-      image: '/images/projects/bi-dashboard.png',
-      technologies: [DiPython, MdWork, SiTensorflow],
-    },
-    {
-      id: 'social-platform',
-      title: 'Social Media Platform',
-      description: 'Full-featured social networking platform with real-time messaging, content sharing, and user engagement.',
-      image: '/images/projects/social-platform.png',
-      technologies: [DiReact, DiNodejs, DiMongodb, SiTypescript],
+      id: 'project-8-ui-design',
+      title: 'UI/Graphic Designer',
+      description: 'Logos, templates, thumbnails, banners—clean, consistent design that supports intuitive user experiences.',
+      image: '/images/projects/ui_design.png',
+      technologies: [DiReact],
     },
   ];
 
@@ -195,6 +203,7 @@ const Portfolio: React.FC = () => {
                   return <Icon key={index} />;
                 })}
               </TechIcons>
+              <MoreLink>Learn more →</MoreLink>
             </ProjectCard>
           ))}
         </ProjectsGrid>

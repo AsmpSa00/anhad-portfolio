@@ -93,68 +93,63 @@ const ExperienceDetail: React.FC = () => {
 
   // Experience data - in a real app, this would come from an API or context
   const experienceData: Record<string, any> = {
-    'needpedia': {
-      company: 'NEEDPEDIA',
-      role: 'Developer',
-      period: 'May 2023 - Present',
-      companyImage: '/images/companies/needpedia.png', // Placeholder path
+    'gdsc-mcmaster': {
+      company: 'Google Developer Student Clubs (GDSC) McMaster University',
+      role: 'Open Source AI Developer',
+      period: 'Sep 2025 - Present · Hamilton, Ontario, Canada · Hybrid',
       description: `
-        <p>As a Developer at NEEDPEDIA, I have been instrumental in building and maintaining web applications that serve thousands of users daily. My role encompasses full-stack development with a focus on creating scalable, maintainable solutions.</p>
+        <p>Selected as an AI Specialist for the GDSC Open Source team, a group tasked with building <strong>InterfaceAI</strong>, a next-generation agent designed to revolutionize the web. Our mission is to shift web browsing from an "imperative" model (requiring manual steps) to a "declarative" one (stating a final goal). We are building an AI-powered Chrome extension that autonomously translates natural language commands ("book a flight," "open my calculus lecture") into on-screen actions by navigating webpages, identifying UI elements, and executing tasks.</p>
+        
+        <p>As an AI specialist and solution architect on the team, my role involves designing the high-level system architecture for our agentic workflows. I am focused on developing two key components:</p>
         
         <h3>Key Responsibilities:</h3>
         <ul>
-          <li>Developed and maintained full-stack web applications using React, Node.js, and MongoDB</li>
-          <li>Implemented RESTful APIs and integrated third-party services</li>
-          <li>Collaborated with cross-functional teams to deliver features on time</li>
-          <li>Optimized application performance and improved user experience</li>
-          <li>Participated in code reviews and maintained coding standards</li>
+          <li><strong>Step Creator:</strong> An agent using <strong>LangGraph</strong> to decompose complex user intent (e.g., "message my first Instagram DM") into a precise, step-by-step plan for the action performer.</li>
+          <li><strong>Memory AI Agent:</strong> A system designed to scan for and securely store user context and preferences (e.g., location, common tasks) in a <strong>GCP BigTable</strong> database. This allows the AI to make intelligent assumptions and operate more autonomously, reducing the need for clarifying prompts.</li>
+          <li>Contribute to a high-velocity agile team, working in weekly sprints, managing tasks on GitHub, and developing solutions within a CI/CD pipeline.</li>
         </ul>
         
         <h3>Technologies Used:</h3>
         <ul>
-          <li>Frontend: React, TypeScript, HTML5, CSS3</li>
-          <li>Backend: Node.js, Express.js, MongoDB</li>
-          <li>Tools: Git, Docker, AWS, Postman</li>
+          <li>Python</li>
+          <li>LangGraph</li>
+          <li>GCP (BigTable, Cloud SQL)</li>
+          <li>PostgreSQL</li>
+          <li>Docker</li>
+          <li>Playwright</li>
+          <li>React</li>
+          <li>TypeScript</li>
         </ul>
+      `,
+    },
+    'needpedia': {
+      company: 'NEEDPEDIA',
+      role: 'Developer',
+      period: 'May 2023 – Feb 2024 · Remote',
+      description: `
+        <p>At NEEDPEDIA, I contributed across the stack to deliver dynamic, user-friendly applications and automated workflows.</p>
         
-        <h3>Achievements:</h3>
+        <h3>Highlights:</h3>
         <ul>
-          <li>Reduced page load times by 40% through code optimization</li>
-          <li>Implemented new features that increased user engagement by 25%</li>
-          <li>Successfully migrated legacy code to modern frameworks</li>
+          <li>Utilized <strong>Python</strong> for backend development and <strong>React.js</strong> for frontend UI.</li>
+          <li>Employed <strong>Node.js</strong> for server-side scripting and efficient data processing.</li>
+          <li>Integrated <strong>AI-driven features</strong> to enhance automation and operational efficiency.</li>
+          <li>Collaborated with cross-functional teams to design and ship impactful features.</li>
         </ul>
       `,
     },
     'igeo-consultants': {
       company: 'IGEO Consultants',
-      role: 'Data Analyst',
-      period: 'January 2023 - April 2023',
-      companyImage: '/images/companies/igeo.png', // Placeholder path
+      role: 'Data Analyst / UI/UX Designer',
+      period: 'Sep 2022 – May 2023 · Mississauga, ON',
       description: `
-        <p>At IGEO Consultants, I specialized in geospatial data analysis and visualization, working with complex geographic datasets to provide actionable insights for clients across various industries.</p>
+        <p>At IGEO, I combined data analysis with user-centered design to drive decisions and improve product usability.</p>
         
-        <h3>Key Responsibilities:</h3>
+        <h3>Highlights:</h3>
         <ul>
-          <li>Analyzed large geospatial datasets using ArcGIS and QGIS</li>
-          <li>Created interactive maps and dashboards using Power BI and Tableau</li>
-          <li>Developed Python scripts for data processing and automation</li>
-          <li>Collaborated with clients to understand their data requirements</li>
-          <li>Prepared comprehensive reports and presentations for stakeholders</li>
-        </ul>
-        
-        <h3>Technologies Used:</h3>
-        <ul>
-          <li>GIS Software: ArcGIS, QGIS</li>
-          <li>Programming: Python, R, SQL</li>
-          <li>Visualization: Power BI, Tableau, Matplotlib</li>
-          <li>Databases: PostgreSQL, PostGIS</li>
-        </ul>
-        
-        <h3>Project Highlights:</h3>
-        <ul>
-          <li>Analyzed urban development patterns for city planning initiatives</li>
-          <li>Created flood risk assessment models using elevation data</li>
-          <li>Developed automated reporting systems for environmental monitoring</li>
+          <li>Used <strong>Python</strong> for data analysis and manipulation to extract actionable insights.</li>
+          <li>Leveraged <strong>Power BI</strong> and <strong>Tableau</strong> to visualize trends for decision-making.</li>
+          <li>Applied statistical techniques to identify patterns that informed <strong>UI/UX</strong> design decisions.</li>
         </ul>
       `,
     },
@@ -266,15 +261,6 @@ const ExperienceDetail: React.FC = () => {
           <Company>{experience.company}</Company>
           <Role>{experience.role}</Role>
           <Period>{experience.period}</Period>
-          
-          <CompanyImage 
-            src={experience.companyImage} 
-            alt={`${experience.company} Logo`}
-            onError={(e) => {
-              // Fallback to placeholder if image doesn't exist
-              (e.target as HTMLImageElement).src = 'https://via.placeholder.com/400x200/1e1e1e/007bff?text=Company+Logo';
-            }}
-          />
           
           <Description dangerouslySetInnerHTML={{ __html: experience.description }} />
         </DetailContainer>

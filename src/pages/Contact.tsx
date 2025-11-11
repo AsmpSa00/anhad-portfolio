@@ -1,6 +1,14 @@
 import React, { useState } from 'react';
 import styled from 'styled-components';
 import { Container, PageWrapper, Card, Button, theme } from '../styles/GlobalStyles';
+import { MdEmail, MdPhone } from 'react-icons/md';
+import { FaLinkedin, FaGithub } from 'react-icons/fa';
+
+// React 19 type tweak: cast icon components to ComponentType to satisfy strict JSX element typing
+const EmailIcon = MdEmail as unknown as React.ComponentType<any>;
+const PhoneIcon = MdPhone as unknown as React.ComponentType<any>;
+const LinkedinIcon = FaLinkedin as unknown as React.ComponentType<any>;
+const GithubIcon = FaGithub as unknown as React.ComponentType<any>;
 
 const PageTitle = styled.h1`
   font-size: 3rem;
@@ -68,32 +76,35 @@ const DownloadButton = styled(Button)`
   gap: 0.5rem;
 `;
 
-const ContactInfo = styled.div`
-  margin-bottom: 2rem;
-  text-align: center;
+const ContactIcons = styled.div`
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+  margin-top: 1rem;
 `;
 
-const ContactItem = styled.div`
-  margin-bottom: 1rem;
-  
-  strong {
-    color: ${theme.colors.accent};
-    display: block;
-    margin-bottom: 0.25rem;
+const IconLink = styled.a`
+  width: 44px;
+  height: 44px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  border: 2px solid ${theme.colors.border};
+  color: ${theme.colors.accent};
+  background: transparent;
+  transition: all 0.2s ease;
+
+  &:hover {
+    border-color: ${theme.colors.accent};
+    box-shadow: 0 0 12px rgba(0, 123, 255, 0.4);
+    transform: translateY(-2px);
   }
-  
-  span {
-    color: ${theme.colors.textSecondary};
-    font-size: 1.1rem;
-  }
-  
-  a {
-    color: ${theme.colors.accent};
-    text-decoration: none;
-    
-    &:hover {
-      text-decoration: underline;
-    }
+
+  svg {
+    font-size: 1.25rem;
   }
 `;
 
@@ -206,7 +217,7 @@ const Contact: React.FC = () => {
             <SectionTitle>My Resume</SectionTitle>
             <ResumePreview>
               <ResumeImage
-                src="/images/resume/resume-preview.png"
+                src="/images/resume/resume.png"
                 alt="Anhad Chawla Resume Preview"
                 onError={(e) => {
                   (e.target as HTMLImageElement).src = 'https://via.placeholder.com/400x500/1e1e1e/007bff?text=Resume+Preview';
@@ -220,44 +231,6 @@ const Contact: React.FC = () => {
               </DownloadButton>
             </ResumePreview>
 
-            <ContactInfo>
-              <ContactItem>
-                <strong>Email</strong>
-                <span>
-                  <a href="mailto:anhad@example.com">anhad@example.com</a>
-                </span>
-              </ContactItem>
-              <ContactItem>
-                <strong>Phone</strong>
-                <span>
-                  <a href="tel:+1234567890">+1 (234) 567-8900</a>
-                </span>
-              </ContactItem>
-              <ContactItem>
-                <strong>LinkedIn</strong>
-                <span>
-                  <a 
-                    href="https://linkedin.com/in/anhadchawla" 
-                    target="_blank" 
-                    rel="noopener noreferrer"
-                  >
-                    linkedin.com/in/anhadchawla
-                  </a>
-                </span>
-              </ContactItem>
-              <ContactItem>
-                <strong>GitHub</strong>
-                <span>
-                  <a 
-                    href="https://github.com/anhadchawla" 
-                    target="_blank" 
-                    rel="noopener noreferrer"
-                  >
-                    github.com/anhadchawla
-                  </a>
-                </span>
-              </ContactItem>
-            </ContactInfo>
           </Section>
 
           <Section>
@@ -290,8 +263,43 @@ const Contact: React.FC = () => {
                 </FormGroup>
 
                 <SubmitButton type="submit" variant="primary">
-                  Send Message 🚀
+                  Send Message
                 </SubmitButton>
+
+                <ContactIcons>
+                  <IconLink
+                    href="mailto:anhad11107@gmail.com"
+                    aria-label="Email"
+                    title="Email: anhad11107@gmail.com"
+                  >
+                    <EmailIcon />
+                  </IconLink>
+                  <IconLink
+                    href="tel:+14378822552"
+                    aria-label="Phone"
+                    title="Phone: +1 (437) 882-2552"
+                  >
+                    <PhoneIcon />
+                  </IconLink>
+                  <IconLink
+                    href="https://www.linkedin.com/in/anhad-chawla-a90269208/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="LinkedIn"
+                    title="LinkedIn"
+                  >
+                    <LinkedinIcon />
+                  </IconLink>
+                  <IconLink
+                    href="https://github.com/AsmpSa00"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="GitHub"
+                    title="GitHub"
+                  >
+                    <GithubIcon />
+                  </IconLink>
+                </ContactIcons>
               </form>
             </ContactForm>
           </Section>

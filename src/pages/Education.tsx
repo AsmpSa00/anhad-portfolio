@@ -67,51 +67,73 @@ const Description = styled.p`
   line-height: 1.6;
 `;
 
+const MoreLink = styled.span`
+  display: inline-block;
+  margin-top: 0.75rem;
+  color: ${theme.colors.accent};
+  font-weight: 600;
+  font-size: 0.95rem;
+`;
+
 const Education: React.FC = () => {
   const navigate = useNavigate();
 
   const educationData = [
     {
+      id: 'mcmaster-university',
+      institution: 'McMaster University',
+      degree: 'B.A.Sc., Computer Science (Co-op)',
+      date: '',
+      description: 'Focused on software development and testing, mathematical models, data analysis & security, algorithms, and computational theory.',
+    },
+    {
       id: 'azure-fundamentals',
       institution: 'Microsoft',
-      degree: 'Azure Fundamentals (AZ-900)',
-      date: '2024',
-      description: 'Cloud concepts, Azure services, security, privacy, compliance, and trust.',
+      degree: 'Azure Fundamentals',
+      date: '',
+      description: 'Expanded expertise in cloud computing and Azure services to enhance project delivery with cloud capabilities.',
     },
     {
-      id: 'python-data-science',
+      id: 'python-programming',
       institution: 'University of Michigan',
-      degree: 'Applied Data Science with Python Specialization',
-      date: '2023',
-      description: 'Introduction to Data Science, Applied Plotting, Charting & Data Representation, Applied Machine Learning.',
+      degree: 'Python — Programming',
+      date: '',
+      description: 'Covered Python basics: variables, conditionals, loops, functions, and code reuse with practical exercises.',
     },
     {
-      id: 'react-certification',
-      institution: 'Meta',
-      degree: 'React Native Specialization',
-      date: '2023',
-      description: 'Building cross-platform mobile applications with React Native.',
+      id: 'sql-masterclass',
+      institution: 'Independent',
+      degree: 'SQL Masterclass',
+      date: '',
+      description: 'Proficient with core SQL; applied sorting/filtering, views, and indexes to improve database performance.',
     },
     {
-      id: 'aws-cloud',
-      institution: 'Amazon Web Services',
-      degree: 'AWS Cloud Practitioner',
-      date: '2024',
-      description: 'Cloud fundamentals, AWS services, security, architecture, and pricing.',
+      id: 'react-developer',
+      institution: 'Independent',
+      degree: 'React Developer',
+      date: '',
+      description: 'Built and deployed enterprise-grade React apps using Hooks, Context, Suspense, lazy-loading, and Firebase; shipped PWAs.',
     },
     {
-      id: 'power-bi',
-      institution: 'Microsoft',
-      degree: 'Power BI Data Analyst Associate',
-      date: '2023',
-      description: 'Data modeling, visualization, and business intelligence with Power BI.',
+      id: 'tableau-masterclass',
+      institution: 'Independent',
+      degree: 'Tableau — A–Z Masterclass',
+      date: '',
+      description: 'Visualized data in Tableau to reveal patterns like purchase behavior and sales trends for decision-makers.',
     },
     {
-      id: 'bachelor-degree',
-      institution: 'Your University',
-      degree: 'Bachelor of Science in Computer Science',
-      date: '2020-2024',
-      description: 'Computer Science fundamentals, algorithms, data structures, and software engineering.',
+      id: 'power-bi-masterclass',
+      institution: 'Independent',
+      degree: 'Power BI — Masterclass',
+      date: '',
+      description: 'Produced actionable insights and dashboards to support strategic decisions and competitive advantage.',
+    },
+    {
+      id: 'sm-dy-ossd',
+      institution: "St. Marguerite d'Youville Secondary School",
+      degree: 'OSSD',
+      date: '',
+      description: 'Honor roll (90%+) while excelling across the Ontario Secondary School curriculum.',
     },
   ];
 
@@ -138,6 +160,7 @@ const Education: React.FC = () => {
               <Degree>{edu.degree}</Degree>
               <Date>{edu.date}</Date>
               <Description>{edu.description}</Description>
+              <MoreLink>Learn more →</MoreLink>
             </EducationCard>
           ))}
         </EducationGrid>
