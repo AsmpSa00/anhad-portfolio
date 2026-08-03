@@ -84,7 +84,7 @@ const ExperienceDetail: React.FC = () => {
     'gdsc-mcmaster': {
       company: 'Google Developer Student Clubs (GDSC) McMaster University',
       role: 'Open Source AI Developer',
-      period: 'Sep 2025 - Present · Hamilton, Ontario, Canada · Hybrid',
+      period: 'Sep 2025 - May 2026 · Hamilton, Ontario, Canada · Hybrid',
       description: `
         <p>Selected as an AI Specialist for the GDSC Open Source team, a group tasked with building <strong>InterfaceAI</strong>, a next-generation agent designed to revolutionize the web. Our mission is to shift web browsing from an "imperative" model (requiring manual steps) to a "declarative" one (stating a final goal). We are building an AI-powered Chrome extension that autonomously translates natural language commands ("book a flight," "open my calculus lecture") into on-screen actions by navigating webpages, identifying UI elements, and executing tasks.</p>
         
@@ -126,18 +126,53 @@ const ExperienceDetail: React.FC = () => {
         </ul>
       `,
     },
+    'jobbler': {
+      company: 'Jobbler.ai',
+      role: 'Founder',
+      period: 'Jul 2026 - Present · Brampton, Ontario, Canada · Hybrid',
+      description: `
+        <p>Jobbler automates the part of job hunting nobody wants to do. Long multi-step application forms get reduced to a single submission you review before it goes out.</p>
+
+        <h3>What I am building:</h3>
+        <ul>
+          <li>An <strong>agentic workflow</strong> that reads a posting, maps it to your profile, and fills the application end to end.</li>
+          <li><strong>State persistence and failure handling</strong> so a run can resume where it stopped instead of starting over.</li>
+          <li>A review step that keeps a human in the loop before anything is actually submitted.</li>
+        </ul>
+
+        <h3>Technologies Used:</h3>
+        <ul>
+          <li>Python</li>
+          <li>Node.js</li>
+          <li>LLM Agents</li>
+          <li>MongoDB</li>
+        </ul>
+      `,
+    },
     'igeo-consultants': {
       company: 'IGEO Consultants',
-      role: 'Data Analyst / UI/UX Designer',
-      period: 'Sep 2022 – May 2023 · Mississauga, ON',
+      role: 'AI/ML and DevOps Intern',
+      period: 'May 2026 – Aug 2026 · Mississauga, Ontario, Canada · Hybrid',
       description: `
-        <p>At IGEO, I combined data analysis with user-centered design to drive decisions and improve product usability.</p>
-        
+        <p>IGEO builds GeoMAC, a platform for ordering and analyzing satellite imagery. I worked on turning scattered public imagery reporting into a feed analysts can act on, where reading about a site and ordering fresh imagery of it is a single flow.</p>
+
         <h3>Highlights:</h3>
         <ul>
-          <li>Used <strong>Python</strong> for data analysis and manipulation to extract actionable insights.</li>
-          <li>Leveraged <strong>Power BI</strong> and <strong>Tableau</strong> to visualize trends for decision-making.</li>
-          <li>Applied statistical techniques to identify patterns that informed <strong>UI/UX</strong> design decisions.</li>
+          <li>Built <strong>Node.js ingestion pipelines</strong> pulling satellite imagery reporting from five commercial and open source providers, parsing PDF reports and unstructured social payloads into 270+ structured, geolocated records in <strong>MongoDB</strong>.</li>
+          <li>Developed an <strong>information extraction</strong> layer that resolves facility names, quantities, and dates found in raw analyst text to real coordinates, using a curated gazetteer with a geocoder fallback and reaching <strong>89% location resolution</strong>.</li>
+          <li>Shipped the <strong>Angular and OpenLayers</strong> interface where analysts open a map pin, compare imagery across dates, and order a new satellite collect straight into the existing cart and order pipeline.</li>
+          <li>Found and fixed a <strong>production build failure</strong> that would have broken the Docker and GitLab CI deploy, and added rate limit backoff, caching, and scheduled jobs so external sources stay inside their usage limits.</li>
+        </ul>
+
+        <h3>Technologies Used:</h3>
+        <ul>
+          <li>Node.js</li>
+          <li>Angular</li>
+          <li>MongoDB</li>
+          <li>OpenLayers</li>
+          <li>Docker</li>
+          <li>GitLab CI/CD</li>
+          <li>Python</li>
         </ul>
       `,
     },

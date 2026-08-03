@@ -78,10 +78,24 @@ const Experience: React.FC = () => {
 
   const experienceData = [
     {
+      id: 'jobbler',
+      company: 'Jobbler.ai',
+      role: 'Founder',
+      period: 'Jul 2026 - Present · Brampton, Ontario, Canada · Hybrid',
+      description: 'Building an agentic platform that automates the repetitive parts of job applications, reducing long multi-step forms to a single reviewed submission with resumable, auditable agent runs.',
+    },
+    {
+      id: 'igeo-consultants',
+      company: 'IGEO Consultants',
+      role: 'AI/ML and DevOps Intern',
+      period: 'May 2026 – Aug 2026 · Mississauga, Ontario, Canada · Hybrid',
+      description: 'Built data pipelines that turn satellite imagery reporting from commercial and open source providers into structured, geolocated records, and shipped the map interface where analysts review a site and order new imagery.',
+    },
+    {
       id: 'gdsc-mcmaster',
       company: 'Google Developer Student Clubs (GDSC) McMaster University',
       role: 'Open Source AI Developer',
-      period: 'Sep 2025 - Present · Hamilton, Ontario, Canada · Hybrid',
+      period: 'Sep 2025 - May 2026 · Hamilton, Ontario, Canada · Hybrid',
       description: 'Selected as an AI Specialist for the GDSC Open Source team, building InterfaceAI, a next-generation agent designed to revolutionize web browsing from an imperative to declarative model through AI-powered Chrome extension development.',
     },
     {
@@ -90,13 +104,6 @@ const Experience: React.FC = () => {
       role: 'Developer',
       period: 'May 2023 – Feb 2024 · Remote',
       description: 'Built dynamic applications across Python (backend) and React.js (frontend). Integrated AI-driven features using Node.js to automate workflows and improve efficiency.',
-    },
-    {
-      id: 'igeo-consultants',
-      company: 'IGEO Consultants',
-      role: 'Data Analyst / UI/UX Designer',
-      period: 'Sep 2022 – May 2023 · Mississauga, ON',
-      description: 'Analyzed datasets with Python and visualized insights via Power BI & Tableau. Applied statistical analysis to inform product UX for better user outcomes.',
     },
   ];
 

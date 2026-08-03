@@ -1,0 +1,78 @@
+\documentclass[10pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[margin=0.45in]{geometry}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{titlesec}
+\pagestyle{empty}
+\setlist[itemize]{leftmargin=1.4em, topsep=1pt, itemsep=1pt, parsep=0pt}
+\titleformat{\section}{\large\bfseries\scshape}{}{0em}{}[\titlerule]
+\titlespacing{\section}{0pt}{6pt}{3pt}
+\newcommand{\entry}[4]{%
+  \noindent\textbf{#1}\hfill{#2}\\%
+  \textit{#3}\hfill{#4}\par}
+\begin{document}
+
+\begin{center}
+{\LARGE\bfseries\scshape Anhad Chawla}\\[2pt]
+437-882-2552 | anhad11107@gmail.com\\
+www.anhadchawla.com | linkedin.com/in/anhad-chawla | github.com/AsmpSa00
+\end{center}
+
+\section{Education}
+\noindent\textbf{McMaster University}\hfill Sept 2025 -- April 2029\\
+\textit{Bachelor of Applied Science in Computer Science (Co-op)}\\
+GPA: 3.92/4.0 | Minor: Innovation
+
+\section{Skills}
+\noindent\textbf{AI \& Agents}: LLMs, LangGraph, Multi-Agent Systems, RAG, NLP, Information Extraction, PyTorch, Gemini API\\
+\noindent\textbf{Languages}: Python, TypeScript, JavaScript, C++, SQL\\
+\noindent\textbf{App / Web}: Node.js, Express.js, FastAPI, Angular, React.js, React Native, REST APIs\\
+\noindent\textbf{Data / Geospatial}: MongoDB, GCP (BigTable, Cloud SQL), AWS, Azure, OpenLayers, GeoJSON, Geocoding\\
+\noindent\textbf{DevOps / Tools}: Docker, GitLab CI/CD, Git, Playwright, VS Code API
+
+\section{Experience}
+\entry{Jobbler.ai}{Jul 2026 -- Present}{Founder}{}
+\begin{itemize}
+\item Building an agentic platform that automates the repetitive parts of job applications, reducing long multi-step forms to a single reviewed submission.
+\item Designing agent workflow, state persistence, and failure handling so runs stay resumable and auditable instead of restarting from scratch.
+\end{itemize}
+
+\entry{IGEO Consultants}{May 2026 -- Aug 2026}{AI/ML and DevOps Intern}{}
+\begin{itemize}
+\item Built Node.js ingestion pipelines pulling satellite imagery reporting from five providers, parsing PDF reports and unstructured social payloads into 270+ structured, geolocated MongoDB records.
+\item Developed an information extraction layer resolving facility names, quantities, and dates in raw analyst text to coordinates via a curated gazetteer with geocoder fallback, reaching 89\% location resolution.
+\item Shipped the Angular and OpenLayers interface where analysts open a map pin, compare imagery across dates, and order a new satellite collect into the existing order pipeline.
+\item Fixed a production build failure that would have broken the Docker and GitLab CI deploy; added rate-limit backoff, caching, and scheduled jobs to keep external sources inside usage limits.
+\end{itemize}
+
+\entry{Google Developer Student Clubs (GDSC)}{Sept 2025 -- May 2026}{Open Source AI Developer (InterfaceAI)}{}
+\begin{itemize}
+\item Architected a Step Creator Agent in LangGraph converting natural-language goals into executable browser trajectories, shifting navigation from imperative scripts to declarative AI planning.
+\item Engineered a Memory AI Agent with Python and GCP BigTable to persist user context, enabling stateful autonomous browser sessions.
+\end{itemize}
+
+\entry{Needpedia}{May 2023 -- Feb 2024}{Software Developer}{}
+\begin{itemize}
+\item Built full-stack features in Python and React.js, shipping 5+ internal tools that cut manual task overhead by 25\%.
+\item Optimized Node.js ingestion pipelines to handle 5,000+ requests/hour, improving reliability across internal data workflows.
+\end{itemize}
+
+\section{Projects}
+\noindent\textbf{SkinC (Live on the Apple App Store)} | \textit{React Native, TypeScript, Node.js, MongoDB, AWS}
+\begin{itemize}
+\item Built and launched an AI skin analysis app with camera-based scan onboarding, personalized routines, and subscriptions, engineering the full stack across mobile, backend, cloud, and App Store release.
+\end{itemize}
+
+\noindent\textbf{Switchboard (VS Code Extension)} | \textit{TypeScript, VS Code API, Node.js, Multi-Agent Systems}
+\begin{itemize}
+\item Built a multi-agent orchestration extension routing tasks across Codex, Cursor, Claude, and Gemini through one Leader/Worker workflow, with diff tracking and resumable thread memory.
+\end{itemize}
+
+\noindent\textbf{AI-MER (AI Dating Platform)} | \textit{Python, Gemini API, ElevenLabs, MongoDB}
+\begin{itemize}
+\item Built a platform where Digital Twin agents simulate speed dating from voice-first onboarding, with an EMA-based telemetry engine smoothing sentiment volatility into real-time compatibility scoring.
+\end{itemize}
+
+\end{document}
